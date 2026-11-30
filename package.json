@@ -10,6 +10,7 @@
     "test:push": "tsx src/lib/push/__tests__/detect.replay.ts && tsx src/lib/push/__tests__/notify.test.ts"
   },
   "dependencies": {
+    "@electric-sql/pglite": "^0.6.1",
     "@radix-ui/react-slot": "^1.2.4",
     "@tanstack/react-query": "^5.90.12",
     "@vercel/blob": "^2.8.2",

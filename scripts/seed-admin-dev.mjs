@@ -5,6 +5,11 @@
 //
 //   createdb gamecock_admin_dev
 //   VANTAGE_READ_URL=postgres://localhost/gamecock_admin_dev node scripts/seed-admin-dev.mjs
+//
+// Since Vantage moved to Cloudflare (Q4-52), /admin no longer reads Postgres directly: it
+// loads Vantage's read API into PGlite (src/lib/admin/db.ts). This seed is still useful for
+// working on the admin SQL in psql; to run /admin locally, point VANTAGE_READ_API_URL at a
+// local Vantage (`npm run cf:dev` in ~/code/vantage).
 import pg from "pg";
 
 const url = process.env.VANTAGE_READ_URL || "postgres://localhost/gamecock_admin_dev";
