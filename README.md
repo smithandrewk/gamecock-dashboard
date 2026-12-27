@@ -45,6 +45,12 @@ tells the UI when to ask for that.
 `NEXT_PUBLIC_VAPID_PUBLIC_KEY`, `VAPID_PUBLIC_KEY`, `VAPID_PRIVATE_KEY`, `VAPID_SUBJECT`,
 `CRON_SECRET`, `BLOB_READ_WRITE_TOKEN`.
 
+The secret ones are Sensitive in Vercel, so `vercel env pull` returns them empty and they
+aren't in the Development environment. On Andrew's mini the values are in
+`~/code/gamecock-dashboard/.env.local` (push, cron, Blob), `~/.config/entrpy/gamecock-admin.env`
+(`ADMIN_KEY`) and `~/.config/entrpy/gamecock-vantage-reader.env` (`VANTAGE_READ_*`). Those
+files are the only copies we can read: don't delete them.
+
 **Pieces**
 - `public/sw.js`: shows pushes, focuses/opens the app on tap, re-subscribes on
   `pushsubscriptionchange`. It has no fetch handler and caches nothing, so scores are never
