@@ -1,0 +1,15 @@
+{
+  "host": "www.gamecock.ai",
+  "notFound": true,
+  "open": {
+    "/*": "a public website",
+    "GET /api/espn/[...path]": "scores from ESPN",
+    "GET /api/push/vapid": "the public half of the alerts key",
+    "GET /admin/auth": "signs the owner in: the key is in the address",
+    "POST /api/push/subscribe": "turns a phone's alerts on",
+    "POST /api/push/unsubscribe": "turns them off",
+    "POST /api/push/status": "says whether they're on",
+    "POST /api/push/test": "sends that phone a test alert"
+  },
+  "locks": {}
+}

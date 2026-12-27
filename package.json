@@ -4,7 +4,8 @@
   "private": true,
   "scripts": {
     "dev": "next dev",
-    "build": "next build",
+    "build": "next build && node scripts/login-test.mjs",
+    "test:login": "node scripts/login-test.mjs",
     "start": "next start",
     "lint": "eslint",
     "test:push": "tsx src/lib/push/__tests__/detect.replay.ts && tsx src/lib/push/__tests__/notify.test.ts"
